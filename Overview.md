@@ -11,6 +11,7 @@ What if you want to send your customers a link and grant them the ability to qui
 `http://{yourdomain}/dpa/add/tocart/id/{product_id}-{quantity} (i.e. http://{yourdomain}/dpa/add/tocart/id/123-2)`
 `http://{yourdomain}/dpa/add/tocart/id/{product_1},{product_2} (i.e. http://{yourdomain}/dpa/add/tocart/id/123,223)`
 `http://{yourdomain}/dpa/add/tocart/id/{product_1}-{product_1_quantity},{product_2}-{product_2_quantity} (i.e. http://{yourdomain}/dpa/add/tocart/id/123-3,223-3)`
+
 If you want to remove all previous items from the cart before adding new items use "empty" parameter like below:
 `http://{yourdomain}/dpa/add/tocart/sku/{product_sku}/empty/1`
 
